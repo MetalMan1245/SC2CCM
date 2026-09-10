@@ -1,3 +1,11 @@
+# SC2CCM Linux version
+
+Everything you love about the CCM, completely rewritten for Linux.
+
+WARNING: While this does TECHNICALLY work it is a vibe coded project, and a bad one at that.  It is barely tested and I haven't touched it in quite some time.  I am publishing it in case somebody would like to take up the reins and use my approach as a rough skeleton, though if I come back to this I will probably start over with PyQt6 instead of whatever I was doing here.
+
+The new launcher is in CCM/main.py if you would like to try it.  As far as I'm aware it does work, it's just ugly as sin and untested, so I offer no condolences if it doesn't.  Please let me know if you would like a proper version of this to exist and I will see what I can do.
+
 # SC2CCM
 StarCraft 2 Custom Campaign Manager
 
