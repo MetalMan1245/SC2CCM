@@ -1,3 +1,6 @@
+# Archived status
+The functionality of the CCM would be useful as a Linux application, and as of writing this it is planned for https://github.com/MetalMan1245/SC2_Campaign_Launcher_Linux, and is already written in RogerRoger's fork, just needs to be vetted as it currently doesn't work for me.  There is no reason to use this project, the code is available for posterity and for reference.  If you have some use for it do with it as you please.
+
 # SC2CCM Linux version
 
 Everything you love about the CCM, completely rewritten for Linux.
